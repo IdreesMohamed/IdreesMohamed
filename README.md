@@ -7,11 +7,11 @@
 
   <p>
     <a href="https://github.com/IdreesMohamed"><b>GitHub</b></a> · 
-    <a href="https://www.linkedin.com/in/mohamed-idrees-s/"><b>LinkedIn</b></a>
+    <a href="https://linkedin.com/in/idreesmohamed"><b>LinkedIn</b></a>
   </p>
 </div>
 
----
+<br/>
 
 ### `> ABOUT`
 
@@ -43,8 +43,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=IdreesMohamed&show_icons=true&theme=github_dark&hide_border=true&bg_color=161b22&title_color=22c55e&icon_color=22c55e&text_color=c9d1d9" width="49%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=IdreesMohamed&theme=github-dark-blue&hide_border=true&background=161b22&ring=22c55e&fire=22c55e&currStreakLabel=22c55e" width="49%" />
+  <img src="./stats-strip.svg" width="100%" alt="GitHub Metrics" />
 </div>
 
 <br/>
@@ -53,17 +52,17 @@
 
 <div align="center">
   <a href="https://github.com/IdreesMohamed/IdreesMohamed">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=IdreesMohamed&repo=IdreesMohamed&theme=github_dark&hide_border=true&bg_color=161b22&title_color=e2e8f0&icon_color=22c55e" width="49%" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=IdreesMohamed&repo=IdreesMohamed&theme=github_dark&hide_border=false&border_color=30363d&bg_color=161b22&title_color=e2e8f0&icon_color=22c55e" width="49%" />
   </a>
   <a href="https://github.com/IdreesMohamed/SMS-Spam-Detection">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=IdreesMohamed&repo=SMS-Spam-Detection&theme=github_dark&hide_border=true&bg_color=161b22&title_color=e2e8f0&icon_color=f97316" width="49%" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=IdreesMohamed&repo=SMS-Spam-Detection&theme=github_dark&hide_border=false&border_color=30363d&bg_color=161b22&title_color=e2e8f0&icon_color=f97316" width="49%" />
   </a>
   <br/>
   <a href="https://github.com/IdreesMohamed/Carmel">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=IdreesMohamed&repo=Carmel&theme=github_dark&hide_border=true&bg_color=161b22&title_color=e2e8f0&icon_color=3b82f6" width="49%" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=IdreesMohamed&repo=Carmel&theme=github_dark&hide_border=false&border_color=30363d&bg_color=161b22&title_color=e2e8f0&icon_color=3b82f6" width="49%" />
   </a>
   <a href="https://github.com/IdreesMohamed/HackNex">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=IdreesMohamed&repo=HackNex&theme=github_dark&hide_border=true&bg_color=161b22&title_color=e2e8f0&icon_color=22c55e" width="49%" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=IdreesMohamed&repo=HackNex&theme=github_dark&hide_border=false&border_color=30363d&bg_color=161b22&title_color=e2e8f0&icon_color=22c55e" width="49%" />
   </a>
 </div>
 
