@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./pixel-studio.svg" width="100%" alt="Mohamed Idrees S Pixel Studio" />
+  <img src="./pixel-room-v2.svg" width="100%" alt="Mohamed Idrees S Pixel Studio" />
 
   <p>
     <sub>The window shows the weather in India right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
