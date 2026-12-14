@@ -35,7 +35,7 @@
       </p>
     </td>
     <td width="22%" align="center" valign="middle">
-      <img src="https://avatars.githubusercontent.com/u/146615153?v=4" width="120" style="border-radius: 8px;" alt="Mohamed Idrees S" />
+      <img src="https://github.com/IdreesMohamed.png" width="120" style="border-radius: 8px;" alt="Mohamed Idrees S" />
     </td>
   </tr>
 </table>
