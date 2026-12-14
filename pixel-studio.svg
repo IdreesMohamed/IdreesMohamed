@@ -1,1 +1,89 @@
 
+<svg viewBox="0 0 800 320" width="800" height="320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .pixel { shape-rendering: crispEdges; }
+      .title { font-family: 'Courier New', monospace; font-weight: bold; font-size: 20px; fill: #0f172a; letter-spacing: 3px; }
+      .code { font-family: 'Courier New', monospace; font-size: 8px; fill: #4ade80; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes scroll { 0% { transform: translateY(0px); } 100% { transform: translateY(-28px); } }
+      .cursor { animation: blink 1s infinite; }
+      .scrolling-text { animation: scroll 6s linear infinite; }
+    </style>
+    <clipPath id="screen-clip">
+      <rect x="332" y="130" width="136" height="82" />
+    </clipPath>
+  </defs>
+
+  <rect width="800" height="260" fill="#182232" class="pixel" />
+  <rect y="260" width="800" height="60" fill="#2d1e17" class="pixel" />
+  <rect y="257" width="800" height="4" fill="#111827" class="pixel" />
+
+  
+  <rect x="55" y="40" width="150" height="120" fill="#0b1120" stroke="#334155" stroke-width="6" class="pixel" />
+  <rect x="128" y="40" width="4" height="120" fill="#334155" class="pixel" />
+  <rect x="55" y="98" width="150" height="4" fill="#334155" class="pixel" />
+  <rect x="82" y="58" width="14" height="14" fill="#fef08a" class="pixel" />
+  <rect x="88" y="58" width="8" height="8" fill="#0b1120" class="pixel" />
+  <rect x="165" y="56" width="3" height="3" fill="#ffffff" class="pixel" />
+  <rect x="180" y="76" width="3" height="3" fill="#ffffff" class="pixel" />
+
+  
+  <rect x="260" y="32" width="280" height="34" fill="#f8fafc" stroke="#475569" stroke-width="3" class="pixel" />
+  <text x="400" y="55" text-anchor="middle" class="title">MOHAMED IDREES S</text>
+
+  
+  <circle cx="635" cy="50" r="20" fill="#e2e8f0" stroke="#475569" stroke-width="4" />
+  <rect x="634" y="38" width="2" height="13" fill="#0f172a" class="pixel" />
+  <rect x="634" y="49" width="10" height="2" fill="#0f172a" class="pixel" />
+
+  
+  <rect x="560" y="124" width="150" height="6" fill="#78350f" class="pixel" />
+  <rect x="570" y="96" width="10" height="28" fill="#ef4444" class="pixel" />
+  <rect x="582" y="100" width="10" height="24" fill="#3b82f6" class="pixel" />
+  <rect x="594" y="94" width="12" height="30" fill="#22c55e" class="pixel" />
+  <rect x="608" y="99" width="9" height="25" fill="#eab308" class="pixel" />
+  <rect x="619" y="97" width="11" height="27" fill="#a855f7" class="pixel" />
+  <rect x="560" y="182" width="150" height="6" fill="#78350f" class="pixel" />
+  <rect x="655" y="158" width="10" height="24" fill="#f97316" class="pixel" />
+  <rect x="667" y="154" width="12" height="28" fill="#06b6d4" class="pixel" />
+
+  
+  <rect x="220" y="220" width="360" height="12" fill="#92400e" class="pixel" />
+  <rect x="235" y="232" width="14" height="52" fill="#78350f" class="pixel" />
+  <rect x="551" y="232" width="14" height="52" fill="#78350f" class="pixel" />
+  <rect x="248" y="214" width="26" height="6" fill="#475569" class="pixel" />
+  <rect x="258" y="166" width="5" height="48" fill="#64748b" class="pixel" />
+  <polygon points="246,166 286,166 276,148 256,148" fill="#facc15" />
+  <polygon points="246,166 286,166 315,220 225,220" fill="#fef08a" opacity="0.12" />
+
+  
+  <rect x="325" y="124" width="150" height="90" fill="#0f172a" stroke="#475569" stroke-width="4" class="pixel" />
+  <rect x="392" y="214" width="16" height="6" fill="#475569" class="pixel" />
+  <rect x="378" y="218" width="44" height="3" fill="#64748b" class="pixel" />
+  <g clip-path="url(#screen-clip)">
+    <g class="scrolling-text">
+      <text x="338" y="144" class="code">&gt; feat: Post-Flood ML model</text>
+      <text x="338" y="156" class="code">&gt; fix: HackNex API latency</text>
+      <text x="338" y="168" class="code">&gt; build: Carmel TypeScript UI</text>
+      <text x="338" y="180" class="code">&gt; chore: update README.md</text>
+      <text x="338" y="192" class="code">&gt; feat: SMS-Spam classifier</text>
+      <text x="338" y="204" class="code">&gt; push: main [fea4cb7]</text>
+      <text x="338" y="216" class="code">&gt; status: 63 contributions</text>
+    </g>
+    <rect x="338" y="198" width="6" height="8" fill="#4ade80" class="cursor" />
+  </g>
+
+  
+  <rect x="515" y="202" width="16" height="18" fill="#f8fafc" class="pixel" />
+  <rect x="531" y="206" width="4" height="10" fill="#cbd5e1" class="pixel" />
+  <rect x="135" y="250" width="32" height="28" fill="#b45309" class="pixel" />
+  <rect x="148" y="222" width="6" height="28" fill="#15803d" class="pixel" />
+  <rect x="136" y="228" width="12" height="8" fill="#22c55e" class="pixel" />
+  <rect x="154" y="224" width="14" height="8" fill="#22c55e" class="pixel" />
+  <rect x="615" y="260" width="38" height="16" fill="#f97316" class="pixel" />
+  <rect x="605" y="256" width="14" height="14" fill="#fb923c" class="pixel" />
+  <rect x="605" y="252" width="4" height="4" fill="#f97316" class="pixel" />
+  <rect x="615" y="252" width="4" height="4" fill="#f97316" class="pixel" />
+  <rect x="653" y="268" width="16" height="6" fill="#ea580c" class="pixel" />
+</svg>
